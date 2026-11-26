@@ -1,67 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.pmeal.com/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.920Z</lastmod>
+    <loc>https://www.pmeal.com/blog.html</loc>
+    <lastmod>2026-11-26T23:12:31.753Z</lastmod>
   </url>
   <url>
     <loc>https://www.pmeal.com/publications.html</loc>
-    <lastmod>2026-11-03T03:33:10.939Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/about.html</loc>
-    <lastmod>2026-11-03T03:33:10.920Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2022-12-24/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2023-10-11/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2022-06-03/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2022-10-10/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.924Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2025-11-22/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.938Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2024-06-06/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.935Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2025-01-13/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.936Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2022-02-09/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.923Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2021-07-04/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.921Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2021-12-07/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.921Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.pmeal.com/posts/2021-12-14/index.html</loc>
-    <lastmod>2026-11-03T03:33:10.922Z</lastmod>
+    <lastmod>2026-11-26T23:12:31.778Z</lastmod>
   </url>
   <url>
     <loc>https://www.pmeal.com/research.html</loc>
-    <lastmod>2026-11-03T03:33:10.939Z</lastmod>
+    <lastmod>2026-11-26T23:12:31.778Z</lastmod>
   </url>
   <url>
-    <loc>https://www.pmeal.com/blog.html</loc>
-    <lastmod>2026-11-03T03:33:10.920Z</lastmod>
+    <loc>https://www.pmeal.com/posts/2021-12-07/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.755Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2021-07-04/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.755Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2021-12-14/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.756Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2022-10-10/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2025-01-13/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.774Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2022-12-24/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.759Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/about.html</loc>
+    <lastmod>2026-11-26T23:12:31.753Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2025-11-22/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.778Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2023-10-11/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.759Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2024-06-06/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.773Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2022-02-09/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.757Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/posts/2022-06-03/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.758Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/capabilities.html</loc>
+    <lastmod>2026-11-26T23:12:31.753Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/software.html</loc>
+    <lastmod>2026-11-26T23:12:31.778Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.pmeal.com/index.html</loc>
+    <lastmod>2026-11-26T23:12:31.753Z</lastmod>
   </url>
 </urlset>

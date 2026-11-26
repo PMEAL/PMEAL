@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>index</title>
+<title>PMEAL</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -30,12 +30,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -43,10 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-0d03878fed8da18bf6c52072959b97e8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-4c32c6d34817a83bec6f7f8287961574.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-0d03878fed8da18bf6c52072959b97e8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-57cedaefd8f2545920852451974a59de.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4a790d2d7551d9abc59349630c12e2a5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-1da4cd3a9f81b6a2f2533d860e92e497.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a790d2d7551d9abc59349630c12e2a5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -59,7 +64,6 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -74,11 +78,235 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
 
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
 
+    const options = {
+      valueNames: ['listing-title','listing-author','listing-date','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="_static/css/custom.css">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -86,8 +314,11 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./_static/logo.png" alt="" class="navbar-logo light-content">
-    <img src="./_static/logo.png" alt="" class="navbar-logo dark-content">
+    <img src="./_static/logo.png" alt="PMEAL — Porous Materials Engineering &amp; Analysis Lab" class="navbar-logo light-content">
+    <img src="./_static/logo.png" alt="PMEAL — Porous Materials Engineering &amp; Analysis Lab" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">PMEAL</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -100,12 +331,20 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./publications.html"> 
 <span class="menu-text">Publications</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./research.html"> 
-<span class="menu-text">Research</span></a>
+    <a class="nav-link" href="./capabilities.html"> 
+<span class="menu-text">Capabilities</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./software.html"> 
+<span class="menu-text">Software</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./blog.html"> 
@@ -118,41 +357,420 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="./index.xml"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="https://github.com/PMEAL"> <i class="bi bi-github" role="img" aria-label="PMEAL on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&amp;hl=en"> <i class="bi bi-mortarboard" role="img" aria-label="Google Scholar">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
             <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
-<p><img src="_static/banner.png" class="img-fluid"></p>
-<p>The Porous Materials Engineering &amp; Analysis Lab (PMEAL) focuses on the study of atypical porous media, such as engineered materials including electrodes, membranes, filters, papers, and catalyst supports. These materials are a challenge to study using the classic tools and theories developed for the traditional geoscience applications such as rock, sand, and soil.</p>
-<p>Research in our lab focuses on three main aspects: measuring transport and structural properties by developing novel characterization tools, modeling transport processes and device performance using pore-scale simulations, and making customized materials targeted for specific applications based on the findings and results of the other two steps. We are also interested in visualization of porous materials using x-ray tomography, and extracting information via quantitative analysis on the resultant volumetric images. This aspect of our work actually bridges all three of the main themes.</p>
-<p>PMEAL is run by <a href="https://uwaterloo.ca/chemical-engineering/profile/jgostick">Prof.&nbsp;Jeff Gostick</a> and is located at the <a href="https://uwaterloo.ca">University of Waterloo</a>, in the <a href="https://uwaterloo.ca/chemical-engineering">Department of Chemical Engineering</a>. For more information on the type of projects being pursued by the PMEAL team, take a look at the <a href="https://pmeal.github.io/PMEAL/publications.html">Publications page</a>, or check out Prof.&nbsp;Gostick’s <a href="https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&amp;hl=en">Google Scholar page</a>.</p>
+
+<div class="pmeal-home">
+<div class="pmeal-hero">
+<div class="pmeal-hero-grid">
+<div class="hero-copy">
+<div class="hero-kicker">
+<p>University of Waterloo · Chemical Engineering</p>
+</div>
+<section id="porous-materials-engineering-analysis-lab" class="level1">
+<h1>Porous Materials Engineering &amp; Analysis Lab</h1>
+<div class="hero-lead">
+<p>We study atypical porous materials—electrodes, membranes, filters, papers, and catalyst supports—that don’t fit neatly into the classic tools built for rock, sand, and soil. Led by <a href="./about.html">Prof.&nbsp;Jeff Gostick</a> in the Department of Chemical Engineering at the University of Waterloo.</p>
+</div>
+<div class="hero-actions">
+<p><a href="./research.html" class="pmeal-button pmeal-button-primary">Research overview</a> <a href="./publications.html" class="pmeal-button pmeal-button-secondary">Publications</a></p>
+</div>
+</section>
+</div>
+<div class="hero-figure">
+<div class="hero-showcase" id="pmeal-hero-showcase" aria-label="Featured lab visuals">
+  <div class="hero-showcase-stage">
+    <figure class="hero-slide is-active figure" data-caption="Image-based drainage simulation with synchronized capillary pressure curve (PoreSpy)">
+      <video src="_static/images/fig-vOaPxWwmJr.mp4" autoplay="" loop="" muted="" playsinline="" controls="" preload="metadata" aria-label="Animation of image-based drainage in a 2D porous medium alongside its capillary pressure curve"></video>
+    </figure>
+    <figure class="hero-slide figure" data-caption="4-phase X-ray tomography reconstruction with extracted pore network">
+      <img src="_static/images/tomography-4phase-all-net2.png" alt="A reconstructed porous material with multiple phases and pore-network overlays" loading="eager" class="figure-img">
+    </figure>
+    <figure class="hero-slide figure" data-caption="Two-phase network extraction showing coupled solid and void networks">
+      <img src="_static/images/2_phase_extraction_4.png" alt="Dual-network extraction overlaid on a two-phase porous medium" loading="lazy" class="figure-img">
+    </figure>
+    <figure class="hero-slide figure" data-caption="Lattice-Boltzmann simulation of flow and reaction in a fibrous flow-battery electrode">
+      <img src="_static/images/flow_battery_LBM.png" alt="Pore-scale Lattice-Boltzmann simulation of flow and electrochemical reaction in a fibrous electrode" loading="lazy" class="figure-img">
+    </figure>
+  </div>
+
+  <div class="hero-showcase-meta">
+    <p class="hero-showcase-caption" id="hero-showcase-caption">Image-based drainage simulation with synchronized capillary pressure curve (PoreSpy)</p>
+    <div class="hero-showcase-nav">
+      <button type="button" class="hero-nav-btn" data-dir="-1" aria-label="Previous highlight">←</button>
+      <button type="button" class="hero-nav-btn" data-dir="1" aria-label="Next highlight">→</button>
+    </div>
+  </div>
+
+  <div class="hero-showcase-tabs" role="tablist" aria-label="Select highlight figure">
+    <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-index="0"><span>01</span> Drainage</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="1"><span>02</span> Tomography</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="2"><span>03</span> Dual Network</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="3"><span>04</span> Flow Battery</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const root = document.getElementById("pmeal-hero-showcase");
+  if (!root) return;
+  const slides = Array.from(root.querySelectorAll(".hero-slide"));
+  const tabs = Array.from(root.querySelectorAll(".hero-tab"));
+  const captionEl = document.getElementById("hero-showcase-caption");
+  let current = 0;
+
+  function show(index) {
+    const next = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const active = i === next;
+      slide.classList.toggle("is-active", active);
+      const vid = slide.querySelector("video");
+      if (vid) {
+        if (active) vid.play().catch(() => {});
+        else vid.pause();
+      }
+    });
+    tabs.forEach((tab, i) => {
+      const active = i === next;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+    });
+    captionEl.textContent = slides[next].dataset.caption || "";
+    current = next;
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => show(Number(tab.dataset.index)));
+  });
+  root.querySelectorAll(".hero-nav-btn").forEach((btn) => {
+    btn.addEventListener("click", () => show(current + Number(btn.dataset.dir)));
+  });
+})();
+</script>
+</div>
+</div>
+</div>
+<div class="pmeal-metrics-band">
+<div class="pmeal-metrics-grid">
+<div class="pmeal-metric">
+<div class="pmeal-metric-value">
+<p>Materials</p>
+</div>
+<div class="pmeal-metric-label">
+<p>Electrodes, membranes, filters, papers &amp; catalyst supports</p>
+</div>
+</div>
+<div class="pmeal-metric">
+<div class="pmeal-metric-value">
+<p>3D Imaging</p>
+</div>
+<div class="pmeal-metric-label">
+<p>X-ray tomography and quantitative image analysis</p>
+</div>
+</div>
+<div class="pmeal-metric">
+<div class="pmeal-metric-value">
+<p>Open Source</p>
+</div>
+<div class="pmeal-metric-label">
+<p>Home of the OpenPNM and PoreSpy Python packages</p>
+</div>
+</div>
+<div class="pmeal-metric">
+<div class="pmeal-metric-value">
+<p>UWaterloo</p>
+</div>
+<div class="pmeal-metric-label">
+<p>Department of Chemical Engineering · Waterloo, ON</p>
+</div>
+</div>
+</div>
+</div>
+<div class="home-section">
+<div class="section-heading">
+<div class="section-heading-title">
+<div class="section-kicker">
+<p>What we do</p>
+</div>
+<section id="measure-model-and-make" class="level2">
+<h2 class="anchored" data-anchor-id="measure-model-and-make">Measure, model, and make</h2>
+</section>
+</div>
+<div class="section-heading-copy">
+<p>Our work moves between three areas—measuring properties in the lab, simulating transport at the pore scale, and fabricating tailored materials—with 3D X-ray tomography tying them together.</p>
+</div>
+</div>
+<div class="pmeal-cards">
+<div class="pmeal-card">
+<p><img src="./_static/images/tortuosity-results.png" class="img-fluid" alt="Experimental measurements of transport through a porous material"></p>
+<div class="pmeal-card-body">
+<div class="pmeal-card-number">
+<p>01 · Measure</p>
+</div>
+<section id="characterization" class="level3">
+<h3 class="anchored" data-anchor-id="characterization">Characterization</h3>
+<p>Thin, highly porous, and fibrous layers are difficult to test with standard rock-core instruments. We build custom sample holders and methods to measure their structural and transport properties.</p>
+<p><a href="./capabilities.html">Lab capabilities →</a></p>
+</section>
+</div>
+</div>
+<div class="pmeal-card">
+<p><img src="./_static/images/openpnm_example.png" class="img-fluid" alt="3D pore-network model visualization from OpenPNM"></p>
+<div class="pmeal-card-body">
+<div class="pmeal-card-number">
+<p>02 · Model</p>
+</div>
+<section id="pore-scale-simulation" class="level3">
+<h3 class="anchored" data-anchor-id="pore-scale-simulation">Pore-scale simulation</h3>
+<p>We use pore-network modeling and direct numerical simulation on 3D tomography images to connect microstructure to transport and device performance.</p>
+<p><a href="./research.html">Research overview →</a></p>
+</section>
+</div>
+</div>
+<div class="pmeal-card">
+<p><img src="./_static/images/electrospun.png" class="img-fluid" alt="Microstructure of electrospun fibrous porous materials"></p>
+<div class="pmeal-card-body">
+<div class="pmeal-card-number">
+<p>03 · Make</p>
+</div>
+<section id="material-fabrication" class="level3">
+<h3 class="anchored" data-anchor-id="material-fabrication">Material fabrication</h3>
+<p>Using what we learn from measurements and models, we fabricate customized fibrous and porous materials—such as electrospun electrodes for redox flow batteries.</p>
+<p><a href="./publications.html">Publications →</a></p>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="software-band">
+<div class="home-section">
+<div class="section-heading">
+<div class="section-heading-title">
+<div class="section-kicker">
+<p>Software &amp; open science</p>
+</div>
+<section id="software-developed-in-the-lab" class="level2">
+<h2 class="anchored" data-anchor-id="software-developed-in-the-lab">Software developed in the lab</h2>
+</section>
+</div>
+<div class="section-heading-copy">
+<p>We build cloud tools and open-source Python packages for pore-scale modeling and 3D image analysis, alongside specialized utilities and the Poromics initiative. <a href="./software.html">Explore all software →</a></p>
+</div>
+</div>
+<div class="software-grid software-grid-3">
+<div class="software-card software-card-featured">
+<div class="soft-logo-plate soft-logo-home">
+<p><img src="_static/images/software/porestore.svg" class="img-fluid" alt="PoreStore logo"></p>
+</div>
+<div class="software-label">
+<p>Cloud platform · Python SDK</p>
+</div>
+<section id="porestore" class="level3">
+<h3 class="anchored" data-anchor-id="porestore"><a href="https://porestore.com">PoreStore</a></h3>
+<p>Cloud-based pore-scale analysis of 3D images—network extraction, permeability, and tortuosity solvers with a Python SDK.</p>
+</section>
+</div>
+<div class="software-card">
+<div class="soft-logo-plate soft-logo-home">
+<p><img src="_static/images/software/openpnm.jpg" class="img-fluid" alt="OpenPNM logo"></p>
+</div>
+<div class="software-label">
+<p>Open-source · Python</p>
+</div>
+<section id="openpnm" class="level3">
+<h3 class="anchored" data-anchor-id="openpnm"><a href="https://openpnm.org">OpenPNM</a></h3>
+<p>Pore-network modeling tools for simulating transport phenomena—flow, diffusion, and reaction—in porous materials.</p>
+</section>
+</div>
+<div class="software-card">
+<div class="soft-logo-plate soft-logo-home">
+<p><img src="_static/images/software/porespy.jpg" class="img-fluid" alt="PoreSpy logo"></p>
+</div>
+<div class="software-label">
+<p>Open-source · Python</p>
+</div>
+<section id="porespy" class="level3">
+<h3 class="anchored" data-anchor-id="porespy"><a href="https://porespy.org">PoreSpy</a></h3>
+<p>Image-analysis functions for extracting quantitative structural and transport properties from 3D tomography images.</p>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="home-section home-news">
+<div class="section-heading">
+<div class="section-heading-title">
+<div class="section-kicker">
+<p>Blog</p>
+</div>
+<section id="recent-posts" class="level2">
+<h2 class="anchored" data-anchor-id="recent-posts">Recent posts</h2>
+</section>
+</div>
+<div class="section-heading-copy">
+<p>Occasional notes on software, simulations, and lab updates.</p>
+</div>
+</div>
+</div>
+</div>
 
 
 
-</main> <!-- /main -->
+
+<div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="bmV3cyUyQ3RpcHM=" data-listing-date-sort="1763769600000" data-listing-file-modified-sort="1795734751778" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="244">
+<a href="./posts/2025-11-22/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2025-11-22/cover.svg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Fun with Github actions and bumping version numbers
+</h5>
+<div class="card-text listing-description">
+Someone recently asked me if OpenPNM was still being maintained, and I was pretty shocked to see it had been months since we/I had dealt with any of the basic maintenance…<code></code>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Jeff Gostick
+</div>
+<div class="listing-date">
+Nov 22, 2025
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="bmV3cyUyQ3RpcHM=" data-listing-date-sort="1736726400000" data-listing-file-modified-sort="1795734751774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1573">
+<a href="./posts/2025-01-13/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2025-01-13/plotted_mesh.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Tips and Tricks: Converting STL files to voxel images
+</h5>
+<div class="card-text listing-description">
+STL files are a common way to represent 3D volumes. They are used by 3D printers and CFD models, among others. I was recently handed a batch of STL files by someone that had…
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Jeff Gostick
+</div>
+<div class="listing-date">
+Jan 13, 2025
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="bmV3cw==" data-listing-date-sort="1717545600000" data-listing-file-modified-sort="1795734751773" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="391">
+<a href="./posts/2024-06-06/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/2024-06-06/cover.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Introducing QBIP: a new image-based fluid invasion algorithm including gravity and built for speed
+</h5>
+<div class="card-text listing-description">
+Today we pushed our preprint to the Ar<span class="math inline">\(\chi\)</span>iv, so we can show off our great new “Queue-Based Invasion Percolation” algorithm (QBIP) while we wait for the peer review…
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+Jeff Gostick
+</div>
+<div class="listing-date">
+Jun 5, 2024
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -225,6 +843,24 @@ ul.task-list li input[type="checkbox"] {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/www\.pmeal\.com");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -239,6 +875,12 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
@@ -628,8 +1270,49 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Porous Materials Engineering &amp; Analysis Lab · Dept. of Chemical Engineering, University of Waterloo</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://porestore.com">
+<p>PoreStore</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://openpnm.org">
+<p>OpenPNM</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://porespy.org">
+<p>PoreSpy</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&amp;hl=en">
+<p>Google Scholar</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/PMEAL">
+      <i class="bi bi-github" role="img" aria-label="PMEAL on GitHub">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
