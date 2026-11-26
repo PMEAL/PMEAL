@@ -5,25 +5,72 @@ execute:
   freeze: auto
 
 website:
-  title: ""
+  title: "PMEAL"
   site-url: https://www.pmeal.com
+  search:
+    location: navbar
+    type: overlay
   navbar:
-    logo: _static/logo.png  
+    logo: _static/logo.png
+    logo-alt: "PMEAL — Porous Materials Engineering & Analysis Lab"
+    pinned: true
+    collapse: true
     left:
       - href: index.qmd
         text: Home
-      - publications.qmd
-      - research.qmd
-      - blog.qmd
-      - about.qmd
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: capabilities.qmd
+        text: Capabilities
+      - href: software.qmd
+        text: Software
+      - href: blog.qmd
+        text: Blog
+      - href: about.qmd
+        text: About
     right:
-      - icon: rss
-        href: index.xml
+      - icon: github
+        href: https://github.com/PMEAL
+        aria-label: PMEAL on GitHub
+      - icon: mortarboard
+        href: https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&hl=en
+        aria-label: Google Scholar
+  page-footer:
+    border: true
+    left: "Porous Materials Engineering & Analysis Lab · Dept. of Chemical Engineering, University of Waterloo"
+    right:
+      - text: PoreStore
+        href: https://porestore.com
+      - text: OpenPNM
+        href: https://openpnm.org
+      - text: PoreSpy
+        href: https://porespy.org
+      - text: Google Scholar
+        href: https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&hl=en
+      - icon: github
+        href: https://github.com/PMEAL
+        aria-label: PMEAL on GitHub
 
 format:
   html:
-    theme: lux
+    theme:
+      light:
+        - cosmo
+        - brand
+        - _static/css/pmeal-light.scss
+        - _static/css/pmeal.scss
+      dark:
+        - darkly
+        - brand
+        - _static/css/pmeal-dark.scss
+        - _static/css/pmeal.scss
+    css: _static/css/custom.css
+    link-external-newwindow: true
+    smooth-scroll: true
     toc: true
 
 resources:
   - CNAME
+  - _static/images/fig-vOaPxWwmJr.mp4

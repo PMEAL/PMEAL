@@ -3,6 +3,7 @@ title: "Prof Gostick Named Inaugural Azzam-Dullien Endowed Professor"
 author: "Jeff Gostick"
 date: "December 7, 2021"
 categories: [news]
+image: cover.svg
 ---
 
 # Prof Gostick Named Inaugural Azzam-Dullien Endowed Professor

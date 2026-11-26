@@ -1,0 +1,55 @@
+/*-- scss:defaults --*/
+$body-bg: #0b1117;
+$body-color: #cbd5e1;
+$headings-color: #f1f5f9;
+$primary: #4ade80;
+$secondary: #94a3b8;
+$link-color: #5eead4;
+$link-hover-color: #99f6e4;
+$navbar-bg: #0b1117;
+$navbar-fg: #e2e8f0;
+$navbar-hl: #5eead4;
+$footer-bg: #0f1722;
+$footer-fg: #94a3b8;
+$code-bg: #141e2b;
+$code-color: #e2e8f0;
+$border-color: #1e293b;
+$border-radius: 0.65rem;
+$border-radius-lg: 1rem;
+$headings-font-weight: 600;
+$content-padding-top: 2.5rem;
+
+/*-- scss:rules --*/
+:root {
+  --pmeal-bg: #0b1117;
+  --pmeal-surface: #0f1722;
+  --pmeal-surface-alt: #16202e;
+  --pmeal-card-bg: #111a26;
+  --pmeal-ink: #f8fafc;
+  --pmeal-ink-body: #cbd5e1;
+  --pmeal-ink-muted: #94a3b8;
+  --pmeal-border: #1e293b;
+  --pmeal-border-strong: #334155;
+  --pmeal-accent: #5eead4;
+  --pmeal-accent-hover: #99f6e4;
+  --pmeal-accent-soft: rgba(94, 234, 212, 0.1);
+  --pmeal-accent-border: rgba(94, 234, 212, 0.25);
+  --pmeal-leaf: #58cc7b;
+  --pmeal-nav-bg: rgba(11, 17, 23, 0.88);
+  --pmeal-banner-bg: #0f1722;
+  --pmeal-dot-color: rgba(148, 163, 184, 0.1);
+  --pmeal-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --pmeal-shadow-md: 0 8px 28px rgba(0, 0, 0, 0.35);
+  --pmeal-shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.48);
+  --pmeal-code-bg: #131d2a;
+  --pmeal-table-stripe: #0f1722;
+  --pmeal-table-hover: #172334;
+}
+
+/* Ensure the light-background PMEAL logo remains crisp in dark mode */
+.navbar-brand.navbar-brand-logo {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 0.28rem 0.65rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="PMEAL website hosted on GitHub Pages illustration">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#cbd5e1" opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f8fafc"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#0d6b5e"/>
+
+  <!-- Browser mockup -->
+  <rect x="96" y="68" width="608" height="364" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="96" y1="116" x2="704" y2="116" stroke="#e2e8f0" stroke-width="1.5"/>
+  <circle cx="126" cy="92" r="5.5" fill="#cbd5e1"/>
+  <circle cx="146" cy="92" r="5.5" fill="#cbd5e1"/>
+  <circle cx="166" cy="92" r="5.5" fill="#cbd5e1"/>
+  <rect x="240" y="79" width="320" height="26" rx="13" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="400" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#0d6b5e">https://www.pmeal.com</text>
+
+  <!-- Minimalist site blocks + git deploy arrow -->
+  <rect x="140" y="152" width="240" height="18" rx="4" fill="#0f172a"/>
+  <rect x="140" y="182" width="180" height="10" rx="4" fill="#cbd5e1"/>
+  <rect x="140" y="202" width="210" height="10" rx="4" fill="#cbd5e1"/>
+  <rect x="140" y="232" width="110" height="30" rx="15" fill="#0d6b5e"/>
+
+  <!-- Right graphic card -->
+  <rect x="430" y="152" width="230" height="140" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <circle cx="490" cy="222" r="14" fill="#0f172a"/>
+  <circle cx="555" cy="194" r="11" fill="#0d6b5e"/>
+  <circle cx="605" cy="242" r="13" fill="#58cc7b"/>
+  <line x1="490" y1="222" x2="555" y2="194" stroke="#0d6b5e" stroke-width="2.5"/>
+  <line x1="555" y1="194" x2="605" y2="242" stroke="#0d6b5e" stroke-width="2.5"/>
+  <line x1="490" y1="222" x2="605" y2="242" stroke="#0d6b5e" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <!-- Bottom branch strip -->
+  <line x1="140" y1="336" x2="660" y2="336" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="400" y="382" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.6" fill="#64748b">STATIC SITE · GITHUB PAGES</text>
+</svg>

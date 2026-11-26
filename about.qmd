@@ -1,8 +1,140 @@
 ---
-title: "About"
+title: ""
+toc: false
+page-layout: full
 ---
 
-## Prof. Gostick's Bio
+::: {.pmeal-about}
 
-<img style="float: left; padding: 3px 10px 1px 1px;" src="_static/images/Gostick-headshot-2019.jpg" width="25%" align="left"><p>Professor Jeff Gostick is the Azzam-Dullien Professor of Chemical Engineering at the University of Waterloo, where he runs the Porous Materials Engineering & Analysis Lab.  Prior to joining UofW he was a Professor in Chemical Engineering at McGill University in Montreal from 2010 to 2016. His PhD work focused on multiphase transport phenomena in hydrogen fuel cells. Upon completion of his PhD from the University of Waterloo in 2008 he did post-doctoral work at Lawrence Berkeley National Lab, where he used the ALS synchrotron to perform 'cat scans' on electrodes, which led to his current interest in volumetric image analysis. He is the lead developer of the open-source software projects [OpenPNM](https://openpnm.org) and [PoreSpy](https://porespy.org), both of which focus on understanding transport phenomena in porous materials at the pore-scale. Prof Gostick was named an Emerging Leader by the Canadian Society of Chemical Engineering in 2019, and was honored with the Azzam-Dullien Professorship in Transport in Porous Media in 2022. With the help of his current and former graduate students, which include dozens of PhD and Master's students, he has published over 100 peer-reviewed journal articles, 6 book chapters, and given hundreds of talks at conferences around the world.</p>
+::: {.about-hero}
+::: {.about-hero-grid}
+::: {.about-portrait-col}
+::: {.about-portrait-frame}
+![](_static/images/Gostick-headshot-2019.jpg){fig-alt="Portrait of Prof. Jeff Gostick"}
+:::
 
+::: {.about-links}
+[UWaterloo Profile](https://uwaterloo.ca/chemical-engineering/profile/jgostick){.about-link-pill}
+[Google Scholar](https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&hl=en){.about-link-pill}
+[GitHub](https://github.com/PMEAL){.about-link-pill}
+:::
+:::
+
+::: {.about-bio-col}
+::: {.section-kicker}
+Principal Investigator · PMEAL
+:::
+
+# Prof. Jeff Gostick
+
+::: {.about-role}
+Azzam-Dullien Professor of Chemical Engineering · University of Waterloo
+:::
+
+::: {.about-bio-text}
+Jeff Gostick is a Professor of Chemical Engineering at the University of Waterloo, where he runs the Porous Materials Engineering & Analysis Lab (PMEAL). Before returning to Waterloo in 2016, he was a faculty member in Chemical Engineering at McGill University in Montreal from 2010 to 2016.
+
+His PhD at Waterloo focused on multiphase transport phenomena in hydrogen fuel cells. Afterward, he spent two years as a postdoc at Lawrence Berkeley National Laboratory using the Advanced Light Source (ALS) synchrotron to perform X-ray "CAT scans" on electrodes—work that sparked his ongoing interest in volumetric image analysis. He is the lead developer of the open-source Python packages [OpenPNM](https://openpnm.org) and [PoreSpy](https://porespy.org).
+
+With the help of his current and former graduate students—including dozens of PhD and Master's students—the group has published over 100 peer-reviewed journal articles, 6 book chapters, and given hundreds of talks at conferences around the world.
+:::
+:::
+:::
+:::
+
+::: {.about-section}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+Background
+:::
+
+## Path to PMEAL
+:::
+
+::: {.section-heading-copy}
+From fuel cell transport experiments and synchrotron imaging to open-source pore-scale simulation tools.
+:::
+:::
+
+::: {.about-timeline}
+::: {.timeline-item}
+::: {.timeline-date}
+2016 – Present
+:::
+::: {.timeline-content}
+### University of Waterloo
+Professor in the Department of Chemical Engineering and director of PMEAL. Named the inaugural Azzam-Dullien Professor in Transport in Porous Media in 2022.
+:::
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+2010 – 2016
+:::
+::: {.timeline-content}
+### McGill University
+Assistant and Associate Professor in the Department of Chemical Engineering in Montreal, where OpenPNM got its start.
+:::
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+2008 – 2010
+:::
+::: {.timeline-content}
+### Lawrence Berkeley National Laboratory
+Postdoctoral researcher using the ALS synchrotron for 3D X-ray tomography of fuel cell electrodes and porous transport layers.
+:::
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+2008
+:::
+::: {.timeline-content}
+### PhD, University of Waterloo
+Doctoral work in Chemical Engineering studying multiphase transport and capillary pressure in hydrogen fuel cell gas diffusion layers.
+:::
+:::
+:::
+:::
+
+::: {.about-band-surface}
+::: {.about-section}
+::: {.about-cards-grid}
+::: {.about-info-card}
+::: {.research-tag}
+Recognition
+:::
+
+### Selected honours
+
+- **Azzam-Dullien Endowed Professorship** in Transport in Porous Media, University of Waterloo (2022)
+- **Emerging Leader Award**, Canadian Society for Chemical Engineering (2019)
+:::
+
+::: {.about-info-card}
+::: {.research-tag}
+Open science
+:::
+
+### Software & group work
+
+Alongside experimental characterization and material fabrication, the group maintains [OpenPNM](https://openpnm.org) and [PoreSpy](https://porespy.org) in the open so researchers can reproduce and build on pore-scale workflows.
+:::
+
+::: {.about-info-card}
+::: {.research-tag}
+Connect
+:::
+
+### Prospective students & collaborators
+
+PMEAL is based in the [Department of Chemical Engineering](https://uwaterloo.ca/chemical-engineering) at the University of Waterloo. Browse our [research](research.qmd), [capabilities](capabilities.qmd), or [publications](publications.qmd) to see current directions.
+:::
+:::
+:::
+:::
+
+:::

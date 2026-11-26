@@ -1,11 +1,296 @@
 ---
+title: ""
+toc: false
+page-layout: full
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  categories: false
+  sort-ui: false
+  filter-ui: false
 ---
 
-![](_static/banner.png)
+::: {.pmeal-home}
 
-The Porous Materials Engineering & Analysis Lab (PMEAL) focuses on the study of atypical porous media, such as engineered materials including electrodes, membranes, filters, papers, and catalyst supports.  These materials are a challenge to study using the classic tools and theories developed for the traditional geoscience applications such as rock, sand, and soil.
+::: {.pmeal-hero}
+::: {.pmeal-hero-grid}
+::: {.hero-copy}
+::: {.hero-kicker}
+University of Waterloo · Chemical Engineering
+:::
 
-Research in our lab focuses on three main aspects: measuring transport and structural properties by developing novel characterization tools, modeling transport processes and device performance using pore-scale simulations, and making customized materials targeted for specific applications based on the findings and results of the other two steps.  We are also interested in visualization of porous materials using x-ray tomography, and extracting information via quantitative analysis on the resultant volumetric images.  This aspect of our work actually bridges all three of the main themes.
+# Porous Materials Engineering & Analysis Lab
 
-PMEAL is run by [Prof. Jeff Gostick](https://uwaterloo.ca/chemical-engineering/profile/jgostick) and is located at the [University of Waterloo](https://uwaterloo.ca), in the [Department of Chemical Engineering](https://uwaterloo.ca/chemical-engineering).  For more information on the type of projects being pursued by the PMEAL team, take a look at the [Publications page](https://pmeal.github.io/PMEAL/publications.html), or check out Prof. Gostick's [Google Scholar page](https://scholar.google.ca/citations?user=ikQG1IkAAAAJ&amp;hl=en).
+::: {.hero-lead}
+We study atypical porous materials—electrodes, membranes, filters, papers, and catalyst supports—that don't fit neatly into the classic tools built for rock, sand, and soil. Led by [Prof. Jeff Gostick](about.qmd) in the Department of Chemical Engineering at the University of Waterloo.
+:::
 
+::: {.hero-actions}
+[Research overview](research.qmd){.pmeal-button .pmeal-button-primary}
+[Publications](publications.qmd){.pmeal-button .pmeal-button-secondary}
+:::
+:::
+
+::: {.hero-figure}
+```{=html}
+<div class="hero-showcase" id="pmeal-hero-showcase" aria-label="Featured lab visuals">
+  <div class="hero-showcase-stage">
+    <figure class="hero-slide is-active" data-caption="Image-based drainage simulation with synchronized capillary pressure curve (PoreSpy)">
+      <video src="_static/images/fig-vOaPxWwmJr.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Animation of image-based drainage in a 2D porous medium alongside its capillary pressure curve"></video>
+    </figure>
+    <figure class="hero-slide" data-caption="4-phase X-ray tomography reconstruction with extracted pore network">
+      <img src="_static/images/tomography-4phase-all-net2.png" alt="A reconstructed porous material with multiple phases and pore-network overlays" loading="eager">
+    </figure>
+    <figure class="hero-slide" data-caption="Two-phase network extraction showing coupled solid and void networks">
+      <img src="_static/images/2_phase_extraction_4.png" alt="Dual-network extraction overlaid on a two-phase porous medium" loading="lazy">
+    </figure>
+    <figure class="hero-slide" data-caption="Lattice-Boltzmann simulation of flow and reaction in a fibrous flow-battery electrode">
+      <img src="_static/images/flow_battery_LBM.png" alt="Pore-scale Lattice-Boltzmann simulation of flow and electrochemical reaction in a fibrous electrode" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="hero-showcase-meta">
+    <p class="hero-showcase-caption" id="hero-showcase-caption">Image-based drainage simulation with synchronized capillary pressure curve (PoreSpy)</p>
+    <div class="hero-showcase-nav">
+      <button type="button" class="hero-nav-btn" data-dir="-1" aria-label="Previous highlight">&#8592;</button>
+      <button type="button" class="hero-nav-btn" data-dir="1" aria-label="Next highlight">&#8594;</button>
+    </div>
+  </div>
+
+  <div class="hero-showcase-tabs" role="tablist" aria-label="Select highlight figure">
+    <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-index="0"><span>01</span> Drainage</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="1"><span>02</span> Tomography</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="2"><span>03</span> Dual Network</button>
+    <button type="button" class="hero-tab" role="tab" aria-selected="false" data-index="3"><span>04</span> Flow Battery</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const root = document.getElementById("pmeal-hero-showcase");
+  if (!root) return;
+  const slides = Array.from(root.querySelectorAll(".hero-slide"));
+  const tabs = Array.from(root.querySelectorAll(".hero-tab"));
+  const captionEl = document.getElementById("hero-showcase-caption");
+  let current = 0;
+
+  function show(index) {
+    const next = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const active = i === next;
+      slide.classList.toggle("is-active", active);
+      const vid = slide.querySelector("video");
+      if (vid) {
+        if (active) vid.play().catch(() => {});
+        else vid.pause();
+      }
+    });
+    tabs.forEach((tab, i) => {
+      const active = i === next;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", active ? "true" : "false");
+    });
+    captionEl.textContent = slides[next].dataset.caption || "";
+    current = next;
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => show(Number(tab.dataset.index)));
+  });
+  root.querySelectorAll(".hero-nav-btn").forEach((btn) => {
+    btn.addEventListener("click", () => show(current + Number(btn.dataset.dir)));
+  });
+})();
+</script>
+```
+:::
+:::
+:::
+
+::: {.pmeal-metrics-band}
+::: {.pmeal-metrics-grid}
+::: {.pmeal-metric}
+::: {.pmeal-metric-value}
+Materials
+:::
+::: {.pmeal-metric-label}
+Electrodes, membranes, filters, papers & catalyst supports
+:::
+:::
+
+::: {.pmeal-metric}
+::: {.pmeal-metric-value}
+3D Imaging
+:::
+::: {.pmeal-metric-label}
+X-ray tomography and quantitative image analysis
+:::
+:::
+
+::: {.pmeal-metric}
+::: {.pmeal-metric-value}
+Open Source
+:::
+::: {.pmeal-metric-label}
+Home of the OpenPNM and PoreSpy Python packages
+:::
+:::
+
+::: {.pmeal-metric}
+::: {.pmeal-metric-value}
+UWaterloo
+:::
+::: {.pmeal-metric-label}
+Department of Chemical Engineering · Waterloo, ON
+:::
+:::
+:::
+:::
+
+::: {.home-section}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+What we do
+:::
+
+## Measure, model, and make
+:::
+
+::: {.section-heading-copy}
+Our work moves between three areas—measuring properties in the lab, simulating transport at the pore scale, and fabricating tailored materials—with 3D X-ray tomography tying them together.
+:::
+:::
+
+::: {.pmeal-cards}
+::: {.pmeal-card}
+![](./_static/images/tortuosity-results.png){fig-alt="Experimental measurements of transport through a porous material"}
+
+::: {.pmeal-card-body}
+::: {.pmeal-card-number}
+01 · Measure
+:::
+
+### Characterization
+
+Thin, highly porous, and fibrous layers are difficult to test with standard rock-core instruments. We build custom sample holders and methods to measure their structural and transport properties.
+
+[Lab capabilities →](capabilities.qmd)
+:::
+:::
+
+::: {.pmeal-card}
+![](./_static/images/openpnm_example.png){fig-alt="3D pore-network model visualization from OpenPNM"}
+
+::: {.pmeal-card-body}
+::: {.pmeal-card-number}
+02 · Model
+:::
+
+### Pore-scale simulation
+
+We use pore-network modeling and direct numerical simulation on 3D tomography images to connect microstructure to transport and device performance.
+
+[Research overview →](research.qmd)
+:::
+:::
+
+::: {.pmeal-card}
+![](./_static/images/electrospun.png){fig-alt="Microstructure of electrospun fibrous porous materials"}
+
+::: {.pmeal-card-body}
+::: {.pmeal-card-number}
+03 · Make
+:::
+
+### Material fabrication
+
+Using what we learn from measurements and models, we fabricate customized fibrous and porous materials—such as electrospun electrodes for redox flow batteries.
+
+[Publications →](publications.qmd)
+:::
+:::
+:::
+:::
+
+::: {.software-band}
+::: {.home-section}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+Software & open science
+:::
+
+## Software developed in the lab
+:::
+
+::: {.section-heading-copy}
+We build cloud tools and open-source Python packages for pore-scale modeling and 3D image analysis, alongside specialized utilities and the Poromics initiative. [Explore all software →](software.qmd)
+:::
+:::
+
+::: {.software-grid .software-grid-3}
+::: {.software-card .software-card-featured}
+::: {.soft-logo-plate .soft-logo-home}
+![](_static/images/software/porestore.svg){fig-alt="PoreStore logo"}
+:::
+
+::: {.software-label}
+Cloud platform · Python SDK
+:::
+
+### [PoreStore](https://porestore.com)
+
+Cloud-based pore-scale analysis of 3D images—network extraction, permeability, and tortuosity solvers with a Python SDK.
+:::
+
+::: {.software-card}
+::: {.soft-logo-plate .soft-logo-home}
+![](_static/images/software/openpnm.jpg){fig-alt="OpenPNM logo"}
+:::
+
+::: {.software-label}
+Open-source · Python
+:::
+
+### [OpenPNM](https://openpnm.org)
+
+Pore-network modeling tools for simulating transport phenomena—flow, diffusion, and reaction—in porous materials.
+:::
+
+::: {.software-card}
+::: {.soft-logo-plate .soft-logo-home}
+![](_static/images/software/porespy.jpg){fig-alt="PoreSpy logo"}
+:::
+
+::: {.software-label}
+Open-source · Python
+:::
+
+### [PoreSpy](https://porespy.org)
+
+Image-analysis functions for extracting quantitative structural and transport properties from 3D tomography images.
+:::
+:::
+:::
+:::
+
+::: {.home-section .home-news}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+Blog
+:::
+
+## Recent posts
+:::
+
+::: {.section-heading-copy}
+Occasional notes on software, simulations, and lab updates.
+:::
+:::
+
+:::
+:::

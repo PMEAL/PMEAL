@@ -1,13 +1,44 @@
 ---
-title: "Blog"
+title: ""
+toc: false
+page-layout: full
 listing:
+  id: blog-listings
   contents: posts
   sort: "date desc"
-  type: default
+  type: grid
+  grid-columns: 3
+  image-height: 210px
+  fields: [image, date, reading-time, title, description, categories]
   categories: true
-  sort-ui: false
-  filter-ui: false
+  sort-ui: [date, title]
+  filter-ui: true
   feed: true
-page-layout: full
-title-block-banner: true
 ---
+
+::: {.pmeal-blog}
+
+::: {.pmeal-page-header}
+::: {.pmeal-page-header-inner}
+::: {.section-kicker}
+Blog & Lab Notes
+:::
+
+# Notes from the lab
+
+::: {.page-lead}
+Occasional posts on pore-scale algorithms, OpenPNM and PoreSpy development, software workflows, and news from the PMEAL group.
+:::
+
+::: {.blog-header-links}
+[Subscribe via RSS](blog.xml){.pmeal-button .pmeal-button-secondary}
+:::
+:::
+:::
+
+::: {.blog-grid-wrap}
+::: {#blog-listings}
+:::
+:::
+
+:::

@@ -1,0 +1,50 @@
+meta:
+  name: PMEAL
+  link:
+    home: https://www.pmeal.com
+
+logo:
+  medium: _static/logo.png
+
+color:
+  palette:
+    slate-950: "#0b1117"
+    slate-900: "#0f172a"
+    slate-700: "#334155"
+    slate-500: "#64748b"
+    slate-200: "#e2e8f0"
+    slate-100: "#f1f5f9"
+    slate-50: "#f8fafc"
+    white: "#ffffff"
+    emerald-700: "#0d6b5e"
+    emerald-600: "#0f766e"
+    leaf: "#58cc7b"
+  primary: emerald-700
+  secondary: slate-700
+  success: leaf
+
+typography:
+  fonts:
+    - family: Newsreader
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+    - family: Plus Jakarta Sans
+      source: google
+      weight: [400, 500, 600, 700]
+    - family: JetBrains Mono
+      source: google
+      weight: [400, 500, 600]
+  base:
+    family: Plus Jakarta Sans
+    size: 1rem
+    line-height: 1.7
+  headings:
+    family: Newsreader
+    weight: 600
+  monospace:
+    family: JetBrains Mono
+    size: 0.88em
+  link:
+    color: emerald-700
+    weight: 500

@@ -3,6 +3,7 @@ title: "PMEAL Blog and Website now hosted on Github Pages"
 author: "Jeff Gostick"
 date: "July 4, 2021"
 categories: [news]
+image: cover.svg
 ---
 
 # PMEAL Blog and Website now hosted on Github Pages

@@ -1,33 +1,289 @@
-# Research
-In the Porous Materials Engineering and Analysis Lab (PMEAL) we study structural and transport properties of non-conventional porous media. By non-conventional media, we refer to materials other than rock and soil which have long been the focus of porous media researchers looking at oil recovery and aquifer management. Non-conventional materials, on the other hand, include electrodes, filters, thin porous films, tissue scaffolds, nanoporous catalysts, and phase segregated polymers. These atypical materials present many new challenges, from simple problems like designing suitable sample holders, to philosophical questions like whether the continuum approximation is satisfied when modeling transport in a layer that is only 10 pores thick. The research cycle in the PMEAL Group involves measuring structural characteristics and transport properties, modeling the transport phenomena in devices to predict performance, and then actually making optimized materials based on the results of the previous steps.  Brief examples of each step are given below.
+---
+title: ""
+toc: false
+page-layout: full
+lightbox: true
+---
 
-<hr>
+::: {.pmeal-research}
 
-## Model
-![](_static/images/openpnm_example.png)
+::: {.pmeal-page-header}
+::: {.pmeal-page-header-inner}
+::: {.section-kicker}
+Research
+:::
 
-The PMEAL group is the lead developer of the <a href="http://openpnm.org" target="_blank" rel="noopener noreferrer">OpenPNM</a> package for performing pore network modeling of porous materials. This package is now fairly mature and is being used by a number of research groups around the world. OpenPNM has been awarded multiple grants from <a href="http://www.canarie.ca" target="_blank" rel="noopener noreferrer">CANARIE</a> to enhance the package.
+# Atypical porous materials
 
-![](_static/images/psd_and_hist.png)
+::: {.page-lead}
+We study structural and transport properties of non-conventional porous media—electrodes, filters, thin porous films, tissue scaffolds, nanoporous catalysts, and phase-segregated polymers. Unlike rock, sand, and soil, these materials often break classic assumptions: from designing sample holders for layers 100 μm thick to testing whether continuum approximations even hold across a layer only 10 pores wide.
+:::
 
-We are also the lead developers of <a href="http://porespy.org" target="_blank" rel="noopener noreferrer">PoreSpy</a>, a collection of functions for measuring various properties of tomography images of porous materials (i.e. volumetric images). This project uses Python and other open source tools, rather than relying on proprietary software. This image shows the pore-size function of the image obtained by inscribing successively smaller spheres in the void space and assigning voxels to the largest engulfing sphere.
+::: {.research-pillars}
+[01 · Model — Pore-network modeling, 3D image analysis & DNS](#model){.research-pillar}
+[02 · Make — Electrospun electrodes & tailored substrates](#make){.research-pillar}
+[03 · Measure — Custom characterization for thin porous layers](#measure){.research-pillar}
+:::
+:::
+:::
 
-![](_static/images/flow_battery_LBM.png)
+::: {.research-section #model}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+01 · Model
+:::
 
-Direct numerical simulation on 3D voxel-based images is becoming increasingly common as computers can handle ever larger data sets, and X-ray tomography devices become more widely available. PMEAL is involved in modeling of reaction and transport directly in the voxel-domain using tools such as the Lattice-Boltzmann method. This work interleaves closely with our PoreSpy package, and is complimentary to OpenPNM. This image shows an ionic solution flowing through a fibrous electrode and undergoing a electrochemical reaction at the fiber surfaces that depletes the reactant concentration (red) far before the outlet.
+## Pore-scale modeling & image analysis
+:::
 
-<hr>
+::: {.section-heading-copy}
+We develop open-source computational tools and physics-based simulations to link 3D microstructure directly to transport and electrochemical performance.
+:::
+:::
 
-## Make
+::: {.research-feature}
+::: {.research-feature-media}
+![3D pore-network model visualization in OpenPNM](_static/images/openpnm_example.png){group="research"}
+:::
 
-![](_static/images/electrospun.png)
+::: {.research-feature-body}
+::: {.research-tag}
+Pore-network modeling
+:::
 
-Electrospinning is an old technique that is seeing new life in the past decade due to its ability to make a very wide range of interesting fibrous materials. PMEAL has been utilizing this technique to produce optimized electrodes for flow batteries. Compared to commercially available materials, the target material has smaller fibers for increased surface area and high porosity to enhance the permeability. This image shows commercial materials with 10 um diameter fibers, compared to our electrospun materials with 1 um diameter fibers. The much smaller fiber size has shown to be highly advantageous for in-situ flow battery performance, as outlined in our recent publications.
+### OpenPNM
 
-<hr>
+PMEAL is the lead developer of [OpenPNM](https://openpnm.org), an open-source Python package for pore-network modeling of transport phenomena in porous materials. Supported by multiple grants from [CANARIE](https://www.canarie.ca), the package is used by research groups around the world to simulate multiphase flow, diffusion, conduction, and reaction across large representative domains.
+:::
+:::
 
-## Measure
+::: {.research-feature .research-feature-reverse}
+::: {.research-feature-media}
+![Local pore-size distribution map and histogram computed with PoreSpy](_static/images/psd_and_hist.png){group="research"}
+:::
 
-One of the ongoing challenges when studying novel, atypical, or non-conventional porous materials is a lack of standard tools for measuring their structural and transport properties.  The porous media literature is filled with solutions for rock cores and sandpacks, but much less has been done toward studying materials that are only 100 um thick, 90% porosity, composed of highly aligned fibers, and so on.  The PMEAL Group has a strong track record developing novel experimental protocols and tools for such situations.  We recently reported a method for measuring effective diffusivity (i.e. tortuosity) using a radial sample holder that requires no sealing gaskets, allowing its use on very thin layers.
+::: {.research-feature-body}
+::: {.research-tag}
+Volumetric image analysis
+:::
 
-![](_static/images/tortuosity-results.png)
+### PoreSpy
+
+We also lead development of [PoreSpy](https://porespy.org), a Python toolkit for extracting quantitative structural and transport properties from 3D X-ray tomography images without relying on proprietary software. The example shown computes a local pore-size distribution by inscribing successively smaller spheres into the void space and assigning each voxel to its largest engulfing sphere.
+:::
+:::
+
+::: {.research-feature}
+::: {.research-feature-media}
+```{=html}
+<figure class="research-video-figure">
+  <video src="_static/images/fig-vOaPxWwmJr.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Image-based drainage simulation alongside capillary pressure curve"></video>
+  <figcaption>Image-based drainage simulation with synchronized capillary pressure curve (PoreSpy)</figcaption>
+</figure>
+```
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Multiphase invasion
+:::
+
+### Image-based drainage & imbibition
+
+Rather than simplifying a microstructure into a mesh or network first, many capillary-dominated invasion processes can be simulated directly on voxel images. We develop fast queue-based algorithms for volume-controlled drainage and imbibition—including gravity and trapping effects—directly on 2D and 3D tomography datasets.
+:::
+:::
+
+::: {.research-feature .research-feature-reverse}
+::: {.research-feature-media}
+![Lattice-Boltzmann simulation of electrolyte flow and reaction in a fibrous electrode](_static/images/flow_battery_LBM.png){group="research"}
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Direct numerical simulation
+:::
+
+### Voxel-domain flow & reaction
+
+As desktop workstations and X-ray tomography become more capable, direct numerical simulation on 3D voxel images has become a practical complement to pore-network modeling. Using methods such as Lattice-Boltzmann (LBM), we resolve flow and surface reaction directly in fibrous electrodes—here showing an ionic electrolyte depleting in reactant concentration (red to blue) as it flows through a carbon-paper microstructure.
+:::
+:::
+
+::: {.research-feature}
+::: {.research-feature-media}
+![Pore-network model predictions vs. experimental polarization curves during Pt catalyst degradation](_static/images/degradation_skewedPtLoss.png){group="research"}
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Electrochemical durability
+:::
+
+### Catalyst layer modeling & degradation
+
+By coupling pore-scale transport with electrochemical kinetics, we study how nanoscale structural changes govern cell-level performance over time—including platinum catalyst dissolution, migration, and uneven loss across PEM fuel cell catalyst layers from beginning-of-life (BOL) to end-of-life (EOL).
+:::
+:::
+
+::: {.research-papers}
+::: {.research-papers-title}
+Selected recent papers · Model
+:::
+
+- Agravante GJ, Gostick JT. *Simulating Transient Pore-Scale Behaviour of Platinum Degradation in PEM Fuel Cells Using Pore Network Modeling.* Journal of Power Sources (2026). [DOI](https://doi.org/10.1016/j.jpowsour.2025.238878)
+- McKague M, Fathiannasab H, Sadeghi MA, Gostick JT. *MAGNET: Medial Axis Guided Network Extraction Tool.* Interpore Journal (2025). [DOI](https://doi.org/10.69631/g47x8w91)
+- Gostick JT, Misaghian N, Irannezhad A, Zhao B. *A computationally efficient queue-based algorithm for simulating volume-controlled drainage under the influence of gravity on volumetric images.* Advances in Water Resources (2024). [DOI](https://doi.org/10.1016/j.advwatres.2024.104799)
+:::
+:::
+
+::: {.research-band-surface}
+::: {.research-section #make}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+02 · Make
+:::
+
+## Tailored porous materials
+:::
+
+::: {.section-heading-copy}
+Insights from characterization and pore-scale simulation guide our fabrication of customized fibrous and composite materials for energy and separation devices.
+:::
+:::
+
+::: {.research-feature}
+::: {.research-feature-media}
+![SEM comparison of commercial 10 μm carbon fibers and PMEAL 1 μm electrospun fibers](_static/images/electrospun.png){group="research"}
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Electrospinning & fabrication
+:::
+
+### Engineered fibrous electrodes & supports
+
+Electrospinning gives us fine control over fiber diameter, porosity, and layered structure. For redox flow batteries, we produce free-standing electrodes with ~1 μm fibers—an order of magnitude smaller than commercial ~10 μm carbon papers—combining high active surface area with high permeability. We also explore sustainable precursors, 3D-printed composite electrodes, and electrospun supports for thin selective membranes.
+:::
+:::
+
+::: {.research-papers}
+::: {.research-papers-title}
+Selected recent papers · Make
+:::
+
+- Abdollahi S, Gostick JT. *High-performance free-standing electrospun electrodes based on sustainable materials for redox flow batteries.* SSRN Preprint. [DOI](http://dx.doi.org/10.2139/ssrn.6216693)
+- Yeetsorn R, Chitvuttichot S, Tuantranont A, Treeratanaphitak T, Gostick JT. *Development of 3D-printed electrodes using polyacrylonitrile/graphene composites for application in polysulfide bromide flow battery.* Chem. Eng. Process. (2025). [DOI](https://doi.org/10.1016/j.cep.2025.110233)
+- Burton N, Abdala A, Zarshenas K, Ghanbari S, Somvanshi C, Gostick JT, Pope MA. *High-Water Vapour Permeance Graphene Oxide Membranes using Electrospun Supports.* Journal of Membrane Science (2024). [DOI](https://doi.org/10.1016/j.memsci.2023.122142)
+:::
+:::
+:::
+
+::: {.research-section #measure}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+03 · Measure
+:::
+
+## Experimental characterization
+:::
+
+::: {.section-heading-copy}
+The porous media literature is full of standard tests for rock cores and sandpacks, but far less exists for 100 μm-thick, 90%-porosity fibrous layers. We build custom protocols and sample holders to fill that gap.
+:::
+:::
+
+::: {.research-feature .research-feature-reverse}
+::: {.research-feature-media}
+![Experimental tortuosity and effective diffusivity measurements across fibrous porous layers](_static/images/tortuosity-results.png){group="research"}
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Custom transport instruments
+:::
+
+### Diffusivity, permeability & capillary pressure
+
+We design bespoke apparatus for thin and fragile porous sheets—such as a radial diffusion cell that measures effective diffusivity (tortuosity) without sealing gaskets, an air–water porous-plate capillary pressure rig that evaluates hydrophobic treatments directly with water, and high-pressure mercury intrusion porosimetry down to 5 nm pores.
+
+[Explore our lab capabilities →](capabilities.qmd)
+:::
+:::
+
+::: {.research-feature}
+::: {.research-feature-media}
+![Two-phase pore-network extraction overlaid on a segmented porous medium](_static/images/2_phase_extraction_4.png){group="research"}
+:::
+
+::: {.research-feature-body}
+::: {.research-tag}
+Bridging experiment & model
+:::
+
+### X-ray tomography & multi-phase extraction
+
+Volumetric X-ray imaging connects all three parts of our research cycle. By imaging fabricated and commercial materials in 3D, we directly validate experimental transport measurements and extract multi-phase networks (capturing both solid and void phases) for simulation.
+:::
+:::
+
+::: {.research-papers}
+::: {.research-papers-title}
+Selected recent papers · Measure
+:::
+
+- Maier L, Pauly L, Gostick JT, Gresser GT, Nieken U. *Spontaneous imbibition in thin anisotropic fibrous media: Experiments and numerical modeling.* Textile Research Journal (2025). [DOI](https://doi.org/10.1177/00405175241268794)
+- Bell E, Morris DRP, Sadeghi MA, Gostick JT. *BEaTmap: Simplified rigorous BET analysis of isothermal adsorption data.* Journal of Open Research Software (2024). [DOI](https://doi.org/10.5334/jors.403)
+- Rashapov R, Imami F, Gostick JT. *A method for measuring in-plane effective diffusivity in thin porous media.* Int. J. Heat Mass Transfer (2018). [DOI](https://doi.org/10.1016/j.ijheatmasstransfer.2018.10.054)
+:::
+:::
+
+::: {.research-band-surface}
+::: {.research-section}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+Applications
+:::
+
+## Where our work gets used
+:::
+
+::: {.section-heading-copy}
+Our fundamental tools and materials focus on energy conversion, storage, and separation technologies where pore-scale transport limits device performance.
+:::
+:::
+
+::: {.research-apps-grid}
+::: {.research-app-card}
+### PEM Fuel Cells
+
+Gas diffusion layers, catalyst layers, two-phase water management, and platinum degradation modeling.
+:::
+
+::: {.research-app-card}
+### Redox Flow Batteries
+
+Electrospun fibrous electrodes, electrolyte permeability, and coupled flow-reaction performance.
+:::
+
+::: {.research-app-card}
+### Membranes & Filters
+
+High-porosity electrospun supports, water-vapor selective membranes, and fibrous filtration media.
+:::
+
+::: {.research-app-card}
+### Catalysts & Batteries
+
+Nanoporous catalyst supports, lithium-ion electrode microstructures, and surface-area characterization.
+:::
+:::
+:::
+:::
+
+:::

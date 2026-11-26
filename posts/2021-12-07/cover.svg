@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Azzam-Dullien Endowed Professorship award emblem">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#cbd5e1" opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#f8fafc"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="6" fill="#0d6b5e"/>
+
+  <!-- Outer card frame -->
+  <rect x="110" y="54" width="580" height="392" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Ribbon tails -->
+  <polygon points="360,260 332,356 368,338 394,358 400,268" fill="#0d6b5e" opacity="0.9"/>
+  <polygon points="440,260 468,356 432,338 406,358 400,268" fill="#0f172a" opacity="0.9"/>
+
+  <!-- Medallion rings -->
+  <circle cx="400" cy="204" r="82" fill="#ecfdf5" stroke="#0d6b5e" stroke-width="2.5"/>
+  <circle cx="400" cy="204" r="68" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="400" cy="204" r="52" fill="#0f172a"/>
+
+  <!-- Stylized star / crest inside medallion -->
+  <polygon points="400,168 410,192 436,194 416,211 422,236 400,222 378,236 384,211 364,194 390,192" fill="#58cc7b"/>
+
+  <!-- Editorial caption -->
+  <text x="400" y="402" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#0f172a">AZZAM-DULLIEN ENDOWED PROFESSORSHIP</text>
+  <text x="400" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#64748b">Department of Chemical Engineering · University of Waterloo</text>
+</svg>

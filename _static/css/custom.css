@@ -1,4 +1,1 @@
-th, td {
-  border: 1px solid lightgray;
-  padding: 15px;
-}
+/* Site-specific overrides (base styling lives in _static/css/pmeal.scss) */

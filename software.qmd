@@ -1,0 +1,250 @@
+---
+title: ""
+toc: false
+page-layout: full
+---
+
+::: {.pmeal-software}
+
+::: {.pmeal-page-header}
+::: {.pmeal-page-header-inner}
+::: {.section-kicker}
+Software & Open Science
+:::
+
+# Porous-media software ecosystem
+
+::: {.page-lead}
+Alongside our experimental and modeling work, PMEAL develops open-source Python packages, cloud-based analysis tools, and community infrastructure for working with 3D images and pore-scale transport simulations.
+:::
+
+::: {.research-pillars}
+[01 · Flagships — PoreStore, OpenPNM & PoreSpy](#flagships){.research-pillar}
+[02 · Specialized Tools — PyTrax, BEaTmap, kabs, pnmlib & TomoTrove](#tools){.research-pillar}
+[03 · Poromics — Community umbrella organization on GitHub](#poromics){.research-pillar}
+:::
+:::
+:::
+
+::: {.soft-section #flagships}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+01 · Flagships
+:::
+
+## Core platforms & libraries
+:::
+
+::: {.section-heading-copy}
+Our primary cloud platform and Python packages for pore-scale image analysis and transport modeling.
+:::
+:::
+
+::: {.soft-spotlight}
+::: {.soft-spotlight-body}
+::: {.soft-brand-row}
+::: {.soft-logo-plate .soft-logo-icon}
+![](_static/images/software/porestore.svg){fig-alt="PoreStore logo"}
+:::
+
+::: {.soft-brand-heading}
+::: {.software-label}
+Featured Platform · Cloud & Python SDK
+:::
+
+### [PoreStore](https://porestore.com)
+:::
+:::
+
+Built by the team behind OpenPNM and PoreSpy, **PoreStore** brings pore-scale 3D image analysis to the cloud—providing scalable network extraction, permeability, and tortuosity solvers alongside a clean Python SDK so researchers and engineers can analyze volumetric datasets without managing local compute infrastructure.
+
+::: {.soft-links}
+[Visit porestore.com →](https://porestore.com){.pmeal-button .pmeal-button-primary}
+:::
+:::
+
+::: {.soft-spotlight-meta}
+- **Workflows:** Network extraction, permeability, tortuosity & 3D analysis
+- **Access:** Web platform + Python SDK
+- **Built on:** OpenPNM & PoreSpy ecosystem
+:::
+:::
+
+::: {.software-grid}
+::: {.software-card}
+::: {.soft-logo-plate .soft-logo-flagship}
+![](_static/images/software/openpnm.jpg){fig-alt="OpenPNM logo"}
+:::
+
+::: {.software-label}
+Open-Source · Python
+:::
+
+### [OpenPNM](https://openpnm.org)
+
+A full-featured Python framework for pore-network modeling of transport phenomena—multiphase flow, diffusion, conduction, and electrochemical reaction—in porous materials.
+
+::: {.soft-card-links}
+[Website & Docs](https://openpnm.org) · [GitHub](https://github.com/PMEAL/OpenPNM)
+:::
+:::
+
+::: {.software-card}
+::: {.soft-logo-plate .soft-logo-flagship}
+![](_static/images/software/porespy.jpg){fig-alt="PoreSpy logo"}
+:::
+
+::: {.software-label}
+Open-Source · Python
+:::
+
+### [PoreSpy](https://porespy.org)
+
+A collection of image-analysis functions for extracting quantitative structural and transport properties—pore-size distributions, drainage, tortuosity, and networks—directly from 3D tomography images.
+
+::: {.soft-card-links}
+[Website & Docs](https://porespy.org) · [GitHub](https://github.com/PMEAL/porespy)
+:::
+:::
+:::
+:::
+
+::: {.soft-band-surface}
+::: {.soft-section #tools}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+02 · Specialized Tools
+:::
+
+## Focused packages & utilities
+:::
+
+::: {.section-heading-copy}
+Smaller, purpose-built tools developed in the lab for specific characterization, simulation, and data workflows.
+:::
+:::
+
+::: {.soft-tools-grid}
+::: {.soft-tool-card}
+::: {.soft-logo-plate}
+![](_static/images/software/pytrax.svg){fig-alt="PyTrax logo"}
+:::
+
+::: {.software-label}
+Tortuosity · Random Walk
+:::
+
+### [PyTrax](https://github.com/PMEAL/pytrax)
+
+Fast random-walk simulations in Python for calculating the directional tortuosity tensor directly on 2D and 3D porous-media images.
+
+::: {.soft-card-links}
+[GitHub](https://github.com/PMEAL/pytrax)
+:::
+:::
+
+::: {.soft-tool-card}
+::: {.soft-logo-plate}
+![](_static/images/software/beatmap.png){fig-alt="BEaTmap logo"}
+:::
+
+::: {.software-label}
+Adsorption · BET Analysis
+:::
+
+### [BEaTmap](https://pmeal.github.io/BEaTmap/)
+
+Reproducible BET specific surface area analysis from gas adsorption isotherms, implementing the Rouquerol criteria with visual heatmaps across relative pressure ranges.
+
+::: {.soft-card-links}
+[Docs](https://pmeal.github.io/BEaTmap/) · [GitHub](https://github.com/PMEAL/BEaTmap) · [JORS Paper](https://doi.org/10.5334/jors.403)
+:::
+:::
+
+::: {.soft-tool-card}
+::: {.soft-logo-plate}
+![](_static/images/software/kabs.png){fig-alt="kabs logo"}
+:::
+
+::: {.software-label}
+Permeability · LBM
+:::
+
+### [kabs](https://kabs.poromics.org)
+
+Focused utility for calculating absolute permeability directly from volumetric images using the Lattice-Boltzmann method.
+
+::: {.soft-card-links}
+[Website](https://kabs.poromics.org) · [GitHub](https://github.com/PMEAL/kabs)
+:::
+:::
+
+::: {.soft-tool-card}
+::: {.soft-logo-plate}
+![](_static/images/software/pnmlib.png){fig-alt="pnmlib logo"}
+:::
+
+::: {.software-label}
+Pore Networks · Functional API
+:::
+
+### [pnmlib](https://pnmlib.poromics.org)
+
+A lightweight, dictionary-based pore-network modeling library emphasizing simple functional building blocks without heavy object-oriented wrappers.
+
+::: {.soft-card-links}
+[Website](https://pnmlib.poromics.org) · [Poromics on GitHub](https://github.com/poromics)
+:::
+:::
+
+::: {.soft-tool-card}
+::: {.soft-logo-plate}
+![](_static/images/software/tomotrove.png){fig-alt="TomoTrove logo"}
+:::
+
+::: {.software-label}
+3D Datasets · Tomography
+:::
+
+### [TomoTrove](https://github.com/poromics/TomoTrove)
+
+Tools and curated workflows for organizing, sharing, and working with 3D X-ray tomography datasets of porous materials.
+
+::: {.soft-card-links}
+[GitHub](https://github.com/poromics/TomoTrove)
+:::
+:::
+:::
+:::
+:::
+
+::: {.soft-section #poromics}
+::: {.cap-cta-card}
+::: {.cap-cta-copy}
+::: {.soft-brand-row}
+::: {.soft-logo-plate .soft-logo-icon}
+![](_static/images/software/poromics.png){fig-alt="Poromics logo"}
+:::
+
+::: {.soft-brand-heading}
+::: {.section-kicker}
+03 · Community Initiative
+:::
+
+## Poromics — An umbrella for porous-media software
+:::
+:::
+
+We are also leading the **poromics** organization on GitHub, envisioned as a shared, community-driven umbrella for porous-media software—similar to what Astropy provides for astronomy. It is still an early-stage effort with modest traction so far due to limited time, but the foundation is there (including projects like `Tortuosity.jl`, `pnmlib`, and `TomoTrove`), and we welcome anyone in the porous-media community interested in collaborating or contributing packages.
+:::
+
+::: {.cap-cta-actions}
+[Explore poromics on GitHub](https://github.com/poromics){.pmeal-button .pmeal-button-primary}
+[Visit poromics.org](https://poromics.org){.pmeal-button .pmeal-button-secondary}
+:::
+:::
+:::
+
+:::

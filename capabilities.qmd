@@ -1,0 +1,299 @@
+---
+title: ""
+toc: false
+page-layout: full
+lightbox: true
+---
+
+::: {.pmeal-capabilities}
+
+::: {.pmeal-page-header}
+::: {.pmeal-page-header-inner}
+::: {.section-kicker}
+Lab Capabilities & Equipment
+:::
+
+# Characterization, testing & fabrication facilities
+
+::: {.page-lead}
+PMEAL maintains a suite of specialized characterization instruments, electrochemical test rigs, and fabrication tools built specifically for thin, fragile, and high-porosity engineered materials—electrodes, membranes, filters, and catalyst supports. We welcome inquiries from industrial and academic partners for collaborative projects or characterization service work.
+:::
+
+::: {.research-pillars}
+[01 · Characterization — Porosimetry, transport & sorption](#characterization){.research-pillar}
+[02 · Electrochemistry — Flow battery & RDE testing](#electrochemistry){.research-pillar}
+[03 · Fabrication — Electrospinning & high-temp furnace](#fabrication){.research-pillar}
+:::
+:::
+:::
+
+::: {.cap-section #characterization}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+01 · Characterization
+:::
+
+## Structural & transport measurements
+:::
+
+::: {.section-heading-copy}
+Standard rock-core instruments rarely work well on 100 μm-thick fibrous layers or hydrophobic electrodes. Most of our transport rigs are custom-built for non-conventional porous materials.
+:::
+:::
+
+::: {.cap-grid}
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Quantachrome PoreMaster mercury intrusion porosimeter](_static/images/lab-styled/mip.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Up to 60,000 psi · Down to 5 nm
+:::
+
+### Pore Size Distribution (MIP)
+
+Equipped with a Quantachrome PoreMaster mercury intrusion porosimeter with the high-pressure option (60,000 psi), capable of resolving pore size distributions down to 5 nm across powders, membranes, and porous electrodes.
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![In-house stainless-steel porous-plate air–water capillary pressure cell](_static/images/lab-styled/pcsw.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Air–Water · Hydrophobic Treatments
+:::
+
+### Air–Water Capillary Pressure Curves
+
+Developed in-house using the porous-plate technique to push water into and out of thin samples. Using water directly—rather than mercury—allows hydrophobic coatings and wettability treatments to be measured under realistic conditions.
+
+::: {.cap-refs}
+References: [Electrochem. Commun. (2008)](https://doi.org/10.1016/j.elecom.2008.08.008) · [J. Power Sources (2009)](https://doi.org/10.1016/j.jpowsour.2009.04.052)
+:::
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Enclosed permeametry apparatus with digital mass-flow controllers](_static/images/lab-styled/perm.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+In-Plane & Through-Plane Flow
+:::
+
+### Permeability Coefficient
+
+Custom permeametry setups for measuring directional (in-plane and through-plane) permeability of thin, compressible fibrous media such as gas diffusion layers, carbon papers, and flow-battery electrodes.
+
+::: {.cap-refs}
+Reference: [J. Power Sources (2006)](https://doi.org/10.1016/j.jpowsour.2006.06.096)
+:::
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Effective diffusivity and tortuosity measurements in thin fibrous layers](_static/images/tortuosity-results.png){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Gasket-Free · Thin Layers
+:::
+
+### Effective Diffusivity & Tortuosity
+
+Custom diffusion apparatus—including a radial sample holder that requires no sealing gaskets—designed to measure effective diffusivity and tortuosity in very thin, high-porosity sheets.
+
+::: {.cap-refs}
+References: [Int. J. Heat Mass Transfer (2018)](https://doi.org/10.1016/j.ijheatmasstransfer.2018.10.054) · [Materials Today Energy (2021)](https://doi.org/10.1016/j.mtener.2021.100641)
+:::
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Through-plane and in-plane electrical conductivity test rig under controlled compression](_static/images/lab-styled/cond.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Controlled Compression
+:::
+
+### Electrical Conductivity
+
+Through-plane and in-plane electrical conductivity measurements under controlled mechanical compression, suited for porous carbon electrodes, fibrous mats, and conductive composite layers.
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Surface Measurement Systems DVS Resolution dynamic vapor sorption instrument](_static/images/lab-styled/dvs.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Dynamic Vapor Sorption · BET Surface Area
+:::
+
+### Specific Surface Area & Vapor Sorption (DVS)
+
+Surface Measurement Systems DVS instrument for dynamic vapor sorption isotherms, water uptake, and BET specific surface area characterization of nanoporous catalysts, membranes, and carbon electrodes.
+
+::: {.cap-refs}
+Reference: [Materials Today Energy (2023)](https://doi.org/10.1016/j.mtener.2023.101333)
+:::
+:::
+:::
+:::
+:::
+
+::: {.cap-band-surface}
+::: {.cap-section #electrochemistry}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+02 · Electrochemical Testing
+:::
+
+## Cell & electrode performance
+:::
+
+::: {.section-heading-copy}
+Beyond ex-situ transport measurements, we evaluate porous electrodes and catalysts directly under operating electrochemical conditions.
+:::
+:::
+
+::: {.cap-grid}
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Redox flow battery single-cell test station with peristaltic pumps and reservoirs](_static/images/lab-styled/rfb.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+In-Situ Single-Cell · Polarization & Cycling
+:::
+
+### Redox Flow Battery Test Station
+
+Single-cell redox flow battery test rig equipped with precision peristaltic pumps, electrolyte reservoirs, and interchangeable flow-field hardware for evaluating polarization performance, pressure drop, and cycling stability of commercial and custom electrospun electrodes.
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Pine Research rotating disk electrode (RDE) rotator and cell assembly](_static/images/lab-styled/rde.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Hydrodynamic Voltammetry · Kinetics
+:::
+
+### Rotating Disk Electrode (RDE)
+
+Pine Research rotating disk electrode system for controlled mass-transport electrochemistry, enabling rapid screening of catalyst activity, reaction kinetics, and diffusion-limited currents in liquid electrolytes.
+:::
+:::
+:::
+:::
+:::
+
+::: {.cap-section #fabrication}
+::: {.section-heading}
+::: {.section-heading-title}
+::: {.section-kicker}
+03 · Fabrication & Thermal Processing
+:::
+
+## Electrospinning & high-temperature furnace
+:::
+
+::: {.section-heading-copy}
+In addition to testing commercial materials, we fabricate custom fibrous mats and thermally convert them into carbonized porous electrodes and supports.
+:::
+:::
+
+::: {.cap-grid .cap-grid-3}
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Rotating-drum electrospinner with syringe pumps and traversing emitter](_static/images/lab-styled/es-drum.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+Tunable Alignment · ~1 μm Fibers
+:::
+
+### Rotating-Drum Electrospinner
+
+Electrospinning system with a rotating cylindrical collector for fabricating continuous fibrous mats with controlled fiber diameter and tunable fiber alignment—from random isotropic networks to highly aligned fibrous sheets.
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Flat-plate X–Y translating electrospinner for large-area fibrous sheets](_static/images/lab-styled/es-xy.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+X–Y Translation · Large-Area Sheets
+:::
+
+### Large-Area X–Y Plate Electrospinner
+
+Flat-plate electrospinner mounted on an X–Y translating stage, enabling uniform thickness across substantially larger sample areas as well as multi-layered or compositionally graded fibrous electrodes.
+:::
+:::
+
+::: {.cap-card}
+::: {.cap-photo-slot}
+![Large-diameter 10 cm high-temperature tube furnace](_static/images/lab-styled/furnace.jpg){group="lab-equipment"}
+:::
+
+::: {.cap-card-body}
+::: {.cap-spec}
+10 cm Tube Diameter · High Temperature
+:::
+
+### Large-Diameter Tube Furnace
+
+High-temperature tube furnace with a generous 10 cm internal diameter, accommodating large-format electrospun mats and porous samples for stabilization, carbonization, and controlled-atmosphere thermal treatment.
+:::
+:::
+:::
+:::
+
+::: {.cap-band-surface}
+::: {.cap-section #collaborate}
+::: {.cap-cta-card}
+::: {.cap-cta-copy}
+::: {.section-kicker}
+Industry & Academic Partnerships
+:::
+
+## Interested in collaborating or testing samples?
+
+We work with industry partners and academic groups on both targeted characterization service work (porosimetry, capillary pressure, permeability, diffusivity, conductivity, DVS/BET, flow-battery and RDE testing) and longer-term collaborative R&D—including custom electrode fabrication and pore-scale modeling.
+:::
+
+::: {.cap-cta-actions}
+[Contact Prof. Gostick (UWaterloo)](https://uwaterloo.ca/chemical-engineering/profile/jgostick){.pmeal-button .pmeal-button-primary}
+[View recent publications](publications.qmd){.pmeal-button .pmeal-button-secondary}
+:::
+:::
+:::
+:::
+
+:::

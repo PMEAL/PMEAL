@@ -3,6 +3,7 @@ title: "Congratulations to Niloo for successfully defending her PhD!"
 author: "Jeff Gostick"
 date: "December 24, 2022"
 categories: [news]
+image: cover.svg
 ---
 
 # Congratulations to Niloo for successfully defending her PhD!
