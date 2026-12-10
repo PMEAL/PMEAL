@@ -25,25 +25,22 @@ color:
 
 typography:
   fonts:
-    - family: Newsreader
+    - family: IBM Plex Sans
       source: google
       weight: [400, 500, 600, 700]
       style: [normal, italic]
-    - family: Plus Jakarta Sans
-      source: google
-      weight: [400, 500, 600, 700]
-    - family: JetBrains Mono
+    - family: IBM Plex Mono
       source: google
       weight: [400, 500, 600]
   base:
-    family: Plus Jakarta Sans
+    family: IBM Plex Sans
     size: 1rem
-    line-height: 1.7
+    line-height: 1.68
   headings:
-    family: Newsreader
+    family: IBM Plex Sans
     weight: 600
   monospace:
-    family: JetBrains Mono
+    family: IBM Plex Mono
     size: 0.88em
   link:
     color: emerald-700
