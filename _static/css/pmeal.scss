@@ -1956,6 +1956,33 @@ main.content img {
   max-width: 100%;
 }
 
+.ps-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.ps-brand img.ps-brand-symbol {
+  display: block;
+  height: 2.15rem;
+  width: 2.15rem;
+  max-width: none;
+  object-fit: contain;
+}
+
+.ps-brand-wordmark {
+  font-family: "Micro 5", monospace;
+  font-weight: 400;
+  font-size: 2.5rem;
+  line-height: 0.85;
+  letter-spacing: 0;
+  color: #0f172a;
+  white-space: nowrap;
+  transform: translateY(1px);
+}
+
 .soft-spotlight {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(16rem, 0.75fr);

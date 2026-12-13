@@ -32,6 +32,9 @@ typography:
     - family: IBM Plex Mono
       source: google
       weight: [400, 500, 600]
+    - family: Micro 5
+      source: google
+      weight: [400]
   base:
     family: IBM Plex Sans
     size: 1rem

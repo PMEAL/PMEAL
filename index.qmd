@@ -234,7 +234,12 @@ We build cloud tools and open-source Python packages for pore-scale modeling and
 ::: {.software-grid .software-grid-3}
 ::: {.software-card .software-card-featured}
 ::: {.soft-logo-plate .soft-logo-home}
-![](_static/images/software/porestore.svg){fig-alt="PoreStore logo"}
+```{=html}
+<span class="ps-brand" role="img" aria-label="PoreStore">
+  <img class="ps-brand-symbol" src="_static/images/software/porestore.svg?v=2" alt="" aria-hidden="true">
+  <span class="ps-brand-wordmark" aria-hidden="true">PoreStore</span>
+</span>
+```
 :::
 
 ::: {.software-label}
